@@ -1,0 +1,8 @@
+build/
+tests/sandbox/
+.minigit/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.user
